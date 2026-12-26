@@ -184,6 +184,9 @@ misrendering them.
 - **The mod browser flagged the mod as unverified on 0.8.8d.** It now builds cleanly against
   the 0.8.8d assemblies, and `max_verified_game_version` is raised to match.
 
+- **The mod browser flagged the mod as unverified on 0.8.9.** It is rebuilt against the 0.8.9
+  assemblies with no source changes needed, and `max_verified_game_version` is raised to match.
+
 - **A failed export destroyed the last good map.** The archive was written straight over the
   previous file, so a crash part way left planes and no manifest, which the app could not
   open. It is now built as `<save>.coimap.tmp` and moved into place only once complete.
